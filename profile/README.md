@@ -1,0 +1,76 @@
+<p align="center">
+  <a href="https://jayceesoftware.com"><img src="assets/banner-1280x360.png" alt="Jay Cee Software" width="100%"></a>
+</p>
+
+<h3 align="center">Indie games and apps from a small team.</h3>
+
+<p align="center">
+  We make games you can play at your own pace, with saves that stay on your device and no accounts to sign up for.<br>
+  Two are playable now: Guild Ledger on Android, and Hero After Hero in the browser and on Windows.
+</p>
+
+<p align="center">
+  <a href="https://jayceesoftware.com"><b>jayceesoftware.com</b></a>
+</p>
+
+## Games
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jayceesoftware.com/guild-ledger/"><img src="assets/guild-ledger.png" alt="Guild Ledger: four hero portraits beside the words 'Found a guild. Keep it alive.'" width="100%"></a>
+      <h3>Guild Ledger</h3>
+      <p><b>Out now · Android</b></p>
+      <p><i>Run a fantasy adventurers' guild, one week at a time.</i></p>
+      <p>Hire heroes in the Tavern, pick the party, read the odds, lead the fight yourself, and climb to First Guild. Free on Google Play, plays offline, no timers or energy.</p>
+      <p>Free with an occasional ad · No purchases · Plays offline · Portrait, one-handed · 8 languages</p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dgithub%26utm_medium%3Dprofile%26utm_campaign%3Dgl_org_profile"><b>Get it on Google Play</b></a> ·
+        <a href="https://jayceesoftware.com/guild-ledger/">Game page</a> ·
+        <a href="https://www.youtube.com/watch?v=9d5zrM4tTwU">Trailer</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jayceesoftware.com/hero-after-hero/"><img src="assets/hero-after-hero.jpg" alt="Hero After Hero: a winter overworld map with settlements, roads and realm borders" width="100%"></a>
+      <h3>Hero After Hero</h3>
+      <p><b>Free · Browser &amp; Windows</b></p>
+      <p><i>Your hero dies, the world remembers, the next hero carries on.</i></p>
+      <p>You play one person in a world that outlives them. Farm, build, trade or rule. When your hero dies in a fight or of old age, the world carries on and you take up someone else's life elsewhere. What the last hero built, cleared or left behind is still there. Hard, one autosave per world, no undo.</p>
+      <p>Free, no ads · No account · Persistent procedural world · English</p>
+      <p>
+        <a href="https://jaycee-software.itch.io/hero-after-hero"><b>Play free on itch.io</b></a> ·
+        <a href="https://jayceesoftware.com/hero-after-hero/">Game page</a> ·
+        <a href="https://www.youtube.com/watch?v=TQVMC1aKrjM">Trailer</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+## In development
+
+More single-player management games, and a few small tools. Each one gets its own page on [jayceesoftware.com](https://jayceesoftware.com) once it is ready to play. No dates yet.
+
+- Football club management, with fictional clubs, leagues and players
+- Open-wheel motorsport team management
+- A comedy pro-wrestling idle game
+- Small offline-first utility apps
+
+## Studio defaults
+
+- **Local saves.** Progress stays on your device or in your browser. We don't upload, sync or back up your saves.
+- **No accounts.** Nothing to sign up for or sign in to.
+- **Your own pace.** No timers and no energy bars.
+- **Plain privacy.** Where a title shows ads or sends anonymous data, our [privacy policy](https://jayceesoftware.com/privacy-policy) says exactly what, title by title.
+
+## Links
+
+| | |
+|---|---|
+| Website | [jayceesoftware.com](https://jayceesoftware.com) |
+| YouTube | [@jayceesoftware](https://www.youtube.com/@jayceesoftware) |
+| itch.io | [jaycee-software](https://jaycee-software.itch.io) |
+| TikTok | [@jay.cee.software](https://www.tiktok.com/@jay.cee.software) |
+| Reddit | [u/Jaycee_Software](https://www.reddit.com/user/Jaycee_Software) |
+| Privacy policy | [jayceesoftware.com/privacy-policy](https://jayceesoftware.com/privacy-policy) |
+| Terms of service | [jayceesoftware.com/terms](https://jayceesoftware.com/terms) |
+| Email | [jayceesoftware.studio@gmail.com](mailto:jayceesoftware.studio@gmail.com) |
