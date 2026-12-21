@@ -70,6 +70,7 @@ More single-player management games, and a few small tools. Each one gets its ow
 | YouTube | [@jayceesoftware](https://www.youtube.com/@jayceesoftware) |
 | itch.io | [jaycee-software](https://jaycee-software.itch.io) |
 | TikTok | [@jay.cee.software](https://www.tiktok.com/@jay.cee.software) |
+| Instagram | [@jay.cee.software](https://www.instagram.com/jay.cee.software/) |
 | Reddit | [u/Jaycee_Software](https://www.reddit.com/user/Jaycee_Software) |
 | Privacy policy | [jayceesoftware.com/privacy-policy](https://jayceesoftware.com/privacy-policy) |
 | Terms of service | [jayceesoftware.com/terms](https://jayceesoftware.com/terms) |
