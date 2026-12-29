@@ -67,6 +67,7 @@ More single-player management games, and a few small tools. Each one gets its ow
 | | |
 |---|---|
 | Website | [jayceesoftware.com](https://jayceesoftware.com) |
+| Discord | [Jay Cee Software](https://discord.gg/HjR2pK9PaK) |
 | YouTube | [@jayceesoftware](https://www.youtube.com/@jayceesoftware) |
 | itch.io | [jaycee-software](https://jaycee-software.itch.io) |
 | TikTok | [@jay.cee.software](https://www.tiktok.com/@jay.cee.software) |
