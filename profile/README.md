@@ -27,7 +27,7 @@
       <p>
         <a href="https://play.google.com/store/apps/details?id=com.jayceesoftware.guildledger&referrer=utm_source%3Dgithub%26utm_medium%3Dprofile%26utm_campaign%3Dgl_org_profile"><b>Get it on Google Play</b></a> ·
         <a href="https://jayceesoftware.com/guild-ledger/">Game page</a> ·
-        <a href="https://www.youtube.com/watch?v=9d5zrM4tTwU">Trailer</a>
+        <a href="https://www.youtube.com/watch?v=yFcrCpdYXtc">Trailer</a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -40,7 +40,7 @@
       <p>
         <a href="https://jaycee-software.itch.io/hero-after-hero"><b>Play free on itch.io</b></a> ·
         <a href="https://jayceesoftware.com/hero-after-hero/">Game page</a> ·
-        <a href="https://www.youtube.com/watch?v=TQVMC1aKrjM">Trailer</a>
+        <a href="https://www.youtube.com/watch?v=PpFSx-yCnTw">Trailer</a>
       </p>
     </td>
   </tr>
@@ -48,12 +48,13 @@
 
 ## In development
 
-More single-player management games, and a few small tools. Each one gets its own page on [jayceesoftware.com](https://jayceesoftware.com) once it is ready to play. No dates yet.
+More single-player games, and a few small tools. The football game and the open-wheel racing game are in testing and have their own pages. The others will get one once they are ready to play. Until then, no dates.
 
-- Football club management, with fictional clubs, leagues and players
-- Open-wheel motorsport team management
-- A comedy pro-wrestling idle game
-- Small offline-first utility apps
+- [Director's Journey: Football](https://jayceesoftware.com/directors-journey-football/) — in testing. Run a football club from the boardroom, with fictional clubs and players
+- [Podium Chasers: Racing Manager](https://jayceesoftware.com/podium-chasers/) — in testing. Run an open-wheel racing team, from the factory to the pit wall, with fictional teams and drivers
+- 1970s/80s wrestling territory — a roguelike card RPG
+- Raindrop physics game — bending springy leaves from the canopy to the stream
+- Small utility apps — offline-first, no accounts
 
 ## Studio defaults
 
